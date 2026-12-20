@@ -13,7 +13,7 @@ I like building back-ends, system integrations and automations that take manual 
 | Project | What it does | Stack |
 |---|---|---|
 | [Despertador Geo](https://github.com/Zetein/despertador-geo) | Android app that rings when you're close to your destination station | React Native (Expo), TypeScript, OpenStreetMap |
-| AutoZapi | Management system for car detailing shops, with WhatsApp updates to customers | NestJS, Prisma, PostgreSQL, React, Docker, Playwright |
+| [AutoZapi](https://github.com/Zetein/AutoZapi) | Management system for car detailing shops, with WhatsApp updates to customers | NestJS, Prisma, PostgreSQL, React, Docker, Playwright |
 | [controle_financeiro](https://github.com/matheussevilha/controle_financeiro) | API that reads bank notifications and logs them to Google Sheets | Python, FastAPI, Google Sheets API |
 | [PDPD-IC](https://github.com/matheussevilha/PDPD-IC) | Undergraduate research on parachute sizing | Python, LaTeX |
 | [programacao_estruturada](https://github.com/matheussevilha/programacao_estruturada) | Structured programming in C, written from the terminal | C |
